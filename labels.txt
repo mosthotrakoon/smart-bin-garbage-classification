@@ -1,0 +1,3 @@
+0 Plastic bottle
+1 Glass bottle
+2 Metal can

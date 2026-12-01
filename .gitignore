@@ -1,0 +1,11 @@
+# Google service account keys (never commit)
+*.json
+!package.json
+
+# IDE
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
