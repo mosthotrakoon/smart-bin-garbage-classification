@@ -1,5 +1,15 @@
 # Smart Bin: Garbage Classification System
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=flat&logo=keras&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
+![pygame](https://img.shields.io/badge/pygame-2E7D32?style=flat&logo=python&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat&logo=arduino&logoColor=white)
+![Google Sheets](https://img.shields.io/badge/Google%20Sheets-34A853?style=flat&logo=googlesheets&logoColor=white)
+![LINE](https://img.shields.io/badge/LINE%20Bot-00C300?style=flat&logo=line&logoColor=white)
+![Senior Project](https://img.shields.io/badge/Senior%20Project-Silpakorn%20University%202023-6A5ACD?style=flat)
+
 **Python (pygame + OpenCV + Keras) · Teachable Machine · Arduino · Google Sheets · LINE Bot**
 
 Senior project, B.Eng. Electronics and Computer System Engineering, Silpakorn University (academic year 2023)
