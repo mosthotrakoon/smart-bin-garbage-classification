@@ -3,7 +3,12 @@
 **Python (pygame + OpenCV + Keras) · Teachable Machine · Arduino · Google Sheets · LINE Bot**
 
 Senior project, B.Eng. Electronics and Computer System Engineering, Silpakorn University (academic year 2023)
-Team: Sirapatsorn Plaiduang, Parkron Huayongthong, Thotrakoon Suksabay · Advisor: Dr. Sopon Phumeechanya
+Advisor: Dr. Sopon Phumeechanya
+
+| Team member | Role |
+|---|---|
+| **Thotrakoon Suksabay** | All software: Python kiosk app, model training and inference, Google Sheets integration, Arduino servo code, LINE Bot |
+| Parkron Huayongthong / Sirapatsorn Plaiduang | Hardware build (Arduino wiring and bin construction), report writing and support |
 
 <!-- Add a photo or GIF of the machine here, e.g. ![smart bin](docs/smart_bin.jpg) -->
 
