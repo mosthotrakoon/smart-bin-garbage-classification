@@ -8,7 +8,8 @@ Advisor: Dr. Sopon Phumeechanya
 | Team member | Role |
 |---|---|
 | **Thotrakoon Suksabay** | All software: Python kiosk app, model training and inference, Google Sheets integration, Arduino servo code, LINE Bot |
-| Parkron Huayongthong / Sirapatsorn Plaiduang | Hardware build (Arduino wiring and bin construction), report writing and support |
+| Parkron Huayongthong | Hardware build (Arduino wiring and bin construction) |
+| Sirapatsorn Plaiduang | Report writing and project support |
 
 <!-- Add a photo or GIF of the machine here, e.g. ![smart bin](docs/smart_bin.jpg) -->
 
